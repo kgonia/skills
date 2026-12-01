@@ -25,6 +25,10 @@ Write things worth writing about that isn’t instantly apparent from its name, 
 Don't write comments when they're not necessary.
 State implementation-specific details that will ultimately make it easier to understand what’s going on.
 
+the WHAT in the name
+the HOW in the code, and
+the WHY in the comment
+
 ## Examples
 
 The examples below use C syntax to demonstrate comment style. The guidance applies to code in any programming language.
